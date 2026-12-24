@@ -1,9 +1,15 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="0wfV-AmIOhbcSY_T9QF5">
-    <mxGraphModel>
+    <mxGraphModel dx="1532" dy="896" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="uTlVAFar8QQHO7gtM85X-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="420" width="780" x="-380" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uTlVAFar8QQHO7gtM85X-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="HETI Project block grant (ADB sovereign loan)" vertex="1">
+          <mxGeometry height="30" width="430" x="-360" y="80" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
