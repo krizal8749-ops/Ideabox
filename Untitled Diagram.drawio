@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="8">
+<mxfile host="app.diagrams.net" pages="9">
   <diagram name="Figure 1 Scope" id="0wfV-AmIOhbcSY_T9QF5">
     <mxGraphModel dx="1541" dy="896" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -1474,6 +1474,35 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CfbsPOMn7F7VBM_rarKA-30" edge="1" parent="1" source="CfbsPOMn7F7VBM_rarKA-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#1E1E1E;strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="CfbsPOMn7F7VBM_rarKA-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hdPYAzfqY4aW8ZQdvFj2" name="S2">
+    <mxGraphModel dx="1414" dy="897" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GGS4uEREVbzzxB5b61b--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B2B2B;strokeWidth=1;fontFamily=Helvetica;fontSize=13;fontColor=#1E1E1E;align=center;verticalAlign=middle;" value="Program&lt;br&gt;mandate" vertex="1">
+          <mxGeometry height="80" width="200" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B2B2B;strokeWidth=1;fontFamily=Helvetica;fontSize=13;fontColor=#1E1E1E;align=center;verticalAlign=middle;" value="Four functional&lt;br&gt;branches" vertex="1">
+          <mxGeometry height="80" width="200" x="262" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B2B2B;strokeWidth=1;fontFamily=Helvetica;fontSize=13;fontColor=#1E1E1E;align=center;verticalAlign=middle;" value="13 functional&lt;br&gt;purposes" vertex="1">
+          <mxGeometry height="80" width="200" x="494" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2B2B2B;strokeWidth=1;fontFamily=Helvetica;fontSize=13;fontColor=#1E1E1E;align=center;verticalAlign=middle;" value="86 activities and&lt;br&gt;immediate outputs" vertex="1">
+          <mxGeometry height="80" width="200" x="726" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--5" edge="1" parent="1" source="GGS4uEREVbzzxB5b61b--1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#1E1E1E;strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="GGS4uEREVbzzxB5b61b--2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--6" edge="1" parent="1" source="GGS4uEREVbzzxB5b61b--2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#1E1E1E;strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="GGS4uEREVbzzxB5b61b--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GGS4uEREVbzzxB5b61b--7" edge="1" parent="1" source="GGS4uEREVbzzxB5b61b--3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#1E1E1E;strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="GGS4uEREVbzzxB5b61b--4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
