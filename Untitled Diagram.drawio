@@ -89,7 +89,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="AJtn8kLDS3CCWiNTEQ8W" name="Figure 2 Timeline">
-    <mxGraphModel dx="526" dy="589" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="615" dy="689" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -223,7 +223,7 @@
           <mxGeometry height="15" width="80" x="20" y="554.5" as="geometry" />
         </mxCell>
         <mxCell id="yP6ML6ELmpi2g-h6uOng-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=hatch;fillColor=#000000;shadow=0;" value="" vertex="1">
-          <mxGeometry height="30" width="215" x="720" y="547" as="geometry" />
+          <mxGeometry height="30" width="200" x="720" y="547" as="geometry" />
         </mxCell>
         <mxCell id="yP6ML6ELmpi2g-h6uOng-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=13;flipV=1;legacyAnchorPoints=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;FY2025&lt;/font&gt;" vertex="1">
           <mxGeometry height="15" width="80" x="20" y="483" as="geometry" />
@@ -277,10 +277,7 @@
           <mxGeometry height="30" width="200" x="680" y="475" as="geometry" />
         </mxCell>
         <mxCell id="yP6ML6ELmpi2g-h6uOng-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=auto;fillColor=light-dark(#808080,#4D4D4D);strokeColor=default;" value="" vertex="1">
-          <mxGeometry height="30" width="135" x="800" y="547" as="geometry" />
-        </mxCell>
-        <mxCell id="yP6ML6ELmpi2g-h6uOng-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="" vertex="1">
-          <mxGeometry height="60" width="65" x="930" y="532" as="geometry" />
+          <mxGeometry height="30" width="120" x="800" y="547" as="geometry" />
         </mxCell>
         <mxCell id="yP6ML6ELmpi2g-h6uOng-77" edge="1" parent="1" source="yP6ML6ELmpi2g-h6uOng-81" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#FFB5B5);strokeWidth=1;dashed=1;dashPattern=8 8;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="yP6ML6ELmpi2g-h6uOng-94" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -315,7 +312,7 @@
         <mxCell id="yP6ML6ELmpi2g-h6uOng-84" parent="yP6ML6ELmpi2g-h6uOng-90" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=auto;fillColor=light-dark(#808080,#4D4D4D);strokeColor=default;" value="" vertex="1">
           <mxGeometry height="20" width="40" y="5" as="geometry" />
         </mxCell>
-        <mxCell id="yP6ML6ELmpi2g-h6uOng-85" parent="yP6ML6ELmpi2g-h6uOng-90" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Implementation and reporting&amp;nbsp;&lt;div&gt;by beneficiaries&lt;/div&gt;" vertex="1">
+        <mxCell id="yP6ML6ELmpi2g-h6uOng-85" parent="yP6ML6ELmpi2g-h6uOng-90" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Grant implementation and beneficiary reporting" vertex="1">
           <mxGeometry height="30" width="205" x="55" as="geometry" />
         </mxCell>
         <mxCell id="yP6ML6ELmpi2g-h6uOng-92" connectable="0" parent="1" style="group" value="" vertex="1">
