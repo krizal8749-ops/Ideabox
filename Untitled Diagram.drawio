@@ -474,8 +474,8 @@
             <mxPoint x="775" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="yP6ML6ELmpi2g-h6uOng-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=default;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#EDEDED);fontSize=12;" value="Study period" vertex="1">
-          <mxGeometry height="15" width="85" x="525" y="213" as="geometry" />
+        <mxCell id="yP6ML6ELmpi2g-h6uOng-96" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=default;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#EDEDED);fontSize=12;" value="Study period (Aug 2023 - Jan 2026)" vertex="1">
+          <mxGeometry height="15" width="205" x="465" y="213" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
