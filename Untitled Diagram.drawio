@@ -3158,10 +3158,119 @@
     </mxGraphModel>
   </diagram>
   <diagram id="pl1O3iL-AQJ8zKzpAvRC" name="Figure 1 Scope v2">
-    <mxGraphModel dx="851" dy="896" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1653" dy="897" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="nRqpd17qnW-h2laGjD92-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F7F7F7;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;Ministry PMU &amp;amp; ADB (Lender)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#444444&quot;&gt;National oversight, withdrawal review &amp;amp; lender clearance&lt;/font&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#555555&quot; style=&quot;font-size: 11px;&quot;&gt;(External audit by Audit Board of the Republic of Indonesia)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="92" width="510" x="550" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#EFEFEF;strokeColor=#222222;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;University Leadership &amp;amp; Authorised Officials&lt;/b&gt;&lt;br&gt;Rector / PPK — Institutional mandate, budget &amp;amp; payment approval&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 11px;&quot;&gt;(Retains formal financial oversight and payment release authority)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="92" width="510" x="1144" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-3" edge="1" parent="1" source="nRqpd17qnW-h2laGjD92-1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=5 4;" target="nRqpd17qnW-h2laGjD92-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=20;spacingTop=12;fontFamily=Segoe UI;fontSize=15;fontColor=#111111;container=1;collapsible=0;" value="&lt;b&gt;HETI Project Block Grant — Project Implementation Unit (PIU) [ADB Sovereign Loan]&lt;/b&gt;" vertex="1">
+          <mxGeometry height="554" width="1104" x="550" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-5" parent="nRqpd17qnW-h2laGjD92-4" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#E4E4E4;strokeColor=#111111;strokeWidth=2;fontFamily=Segoe UI;fontSize=14;fontColor=#111111;spacing=6;" value="&lt;b&gt;PIU Manager (Project Manager / Head of PIU)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Overall PIU leadership, block grant coordination &amp;amp; institutional liaison&lt;/font&gt;" vertex="1">
+          <mxGeometry height="76" width="540" x="282" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-6" parent="nRqpd17qnW-h2laGjD92-4" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#F4F4F4;strokeColor=#222222;strokeWidth=1.8;container=1;collapsible=0;" value="" vertex="1">
+          <mxGeometry height="340" width="648" x="28" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-7" parent="nRqpd17qnW-h2laGjD92-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=14;fontColor=#111111;" value="&lt;b&gt;Research, Innovation, and Entrepreneurship Grants&lt;/b&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 12px;&quot;&gt;Focus of this study (ten schemes in FY2024; 110 funded teams)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="50" width="608" x="20" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-8" parent="nRqpd17qnW-h2laGjD92-6" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#888888;" value="" vertex="1">
+          <mxGeometry height="8" width="588" x="30" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-9" parent="nRqpd17qnW-h2laGjD92-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=13;fontColor=#222222;" value="&lt;b&gt;Administered by PIU Research and Innovation Team&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="608" x="20" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-10" parent="nRqpd17qnW-h2laGjD92-6" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=13.5;fontColor=#111111;spacing=4;" value="&lt;b&gt;Academic Coordinator (Lead)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Scheme direction, quality oversight &amp;amp; team supervision&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="370" x="139" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-11" parent="nRqpd17qnW-h2laGjD92-6" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.6;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=4;" value="&lt;b&gt;Officer 1&lt;/b&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 11.5px;&quot;&gt;Rotates across composite roles&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="58" width="240" x="49" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-12" parent="nRqpd17qnW-h2laGjD92-6" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.6;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=4;" value="&lt;b&gt;Officer 2&lt;/b&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 11.5px;&quot;&gt;Rotates across composite roles&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="58" width="240" x="359" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-13" parent="nRqpd17qnW-h2laGjD92-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11.5;fontColor=#333333;" value="&lt;i&gt;Shared four composite roles (SP, AR, CC, FE) assigned by funding scheme&lt;/i&gt;" vertex="1">
+          <mxGeometry height="26" width="608" x="20" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-14" edge="1" parent="nRqpd17qnW-h2laGjD92-6" source="nRqpd17qnW-h2laGjD92-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.6;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nRqpd17qnW-h2laGjD92-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-15" edge="1" parent="nRqpd17qnW-h2laGjD92-6" source="nRqpd17qnW-h2laGjD92-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.6;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nRqpd17qnW-h2laGjD92-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-16" parent="nRqpd17qnW-h2laGjD92-4" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#FAFAFA;strokeColor=#777777;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontFamily=Segoe UI;fontSize=13;fontColor=#555555;spacing=10;" value="&lt;b&gt;Other Programs in the&lt;br&gt;Block Grant&lt;/b&gt;&lt;br&gt;&lt;br&gt;(e.g., civil works, equipment procurement;&lt;br&gt;other PIU coordinators &amp;amp; teams)&lt;br&gt;&lt;br&gt;&lt;i&gt;Not examined&lt;/i&gt;" vertex="1">
+          <mxGeometry height="340" width="368" x="708" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-17" edge="1" parent="nRqpd17qnW-h2laGjD92-4" source="nRqpd17qnW-h2laGjD92-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.8;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nRqpd17qnW-h2laGjD92-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-18" edge="1" parent="nRqpd17qnW-h2laGjD92-4" source="nRqpd17qnW-h2laGjD92-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=5 4;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nRqpd17qnW-h2laGjD92-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-19" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=5 4;fontFamily=Segoe UI;fontSize=11.5;fontColor=#555555;align=left;labelBackgroundColor=none;spacingLeft=8;" value="&lt;i&gt;Clearance, reporting &amp;amp; audit&lt;/i&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="805" y="332" as="sourcePoint" />
+            <mxPoint x="805" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-20" edge="1" parent="1" style="endArrow=classic;html=1;strokeColor=#222222;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=11.5;fontColor=#222222;align=left;labelBackgroundColor=none;spacingLeft=8;" value="&lt;i&gt;Mandate &amp;amp; payment approval&lt;/i&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1399" y="332" as="sourcePoint" />
+            <mxPoint x="1399" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F2F2F2;strokeColor=#222222;strokeWidth=1.6;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;Partner University Units&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Research Directorate, Entrepreneurship &amp;amp; Career Unit,&lt;br&gt;Business Incubator&lt;/font&gt;&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 11.5px;&quot;&gt;(Technical selection &amp;amp; evaluation on joint schemes)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="112" width="410" x="550" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F2F2F2;strokeColor=#555555;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;Designated Reviewers&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#444444&quot; style=&quot;font-size: 12px;&quot;&gt;Independent proposal &amp;amp;&lt;br&gt;progress assessment&lt;/font&gt;" vertex="1">
+          <mxGeometry height="112" width="256" x="980" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FAFAFA;strokeColor=#777777;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontFamily=Segoe UI;fontSize=13;fontColor=#555555;spacing=6;" value="&lt;b&gt;Other Standing University Units&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Institutional research management,&lt;br&gt;procurement, finance, IT &amp;amp; assets&lt;/font&gt;&lt;br&gt;&lt;i&gt;&lt;font style=&quot;font-size: 11.5px;&quot;&gt;(Not the unit of analysis)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+          <mxGeometry height="112" width="398" x="1256" y="1018" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-24" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#222222;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=11.5;fontColor=#222222;align=left;labelBackgroundColor=none;spacingLeft=8;" value="&lt;i&gt;Joint schemes&lt;/i&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="755" y="946" as="sourcePoint" />
+            <mxPoint x="755" y="1018" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-25" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;dashed=1;dashPattern=5 4;fontFamily=Segoe UI;fontSize=11.5;fontColor=#555555;align=left;labelBackgroundColor=none;spacingLeft=8;" value="&lt;i&gt;Independent assessment&lt;/i&gt;">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1108" y="946" as="sourcePoint" />
+            <mxPoint x="1108" y="1018" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-26" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#222222;strokeWidth=1.8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="1160" as="sourcePoint" />
+            <mxPoint x="600" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-27" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11.5;fontColor=#222222;" value="&lt;i&gt;Direct reporting / formal governance line&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="280" x="608" y="1148" as="geometry" />
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-28" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=5 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="927" y="1160" as="sourcePoint" />
+            <mxPoint x="977" y="1160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nRqpd17qnW-h2laGjD92-29" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11.5;fontColor=#555555;" value="&lt;i&gt;External oversight, independent review, or scope boundary&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="380" x="985" y="1148" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
