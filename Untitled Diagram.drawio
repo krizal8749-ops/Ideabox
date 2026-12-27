@@ -89,14 +89,14 @@
     </mxGraphModel>
   </diagram>
   <diagram id="pl1O3iL-AQJ8zKzpAvRC" name="Figure 1 Scope v2">
-    <mxGraphModel dx="689" dy="374" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1503" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="nRqpd17qnW-h2laGjD92-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#F7F7F7;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;Ministry PMU &amp;amp; ADB (Lender)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#444444&quot;&gt;National oversight, withdrawal review &amp;amp; lender clearance&lt;/font&gt;" vertex="1">
           <mxGeometry height="92" width="510" x="550" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="nRqpd17qnW-h2laGjD92-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#EFEFEF;strokeColor=#222222;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;University Leadership &amp;amp; Authorised Officials&lt;/b&gt;&lt;br&gt;Rector / PPK — Institutional mandate, budget &amp;amp; payment approval&lt;br&gt;&lt;i&gt;&lt;font color=&quot;#333333&quot; style=&quot;font-size: 11px;&quot;&gt;(Retains formal financial oversight and payment release authority)&lt;/font&gt;&lt;/i&gt;" vertex="1">
+        <mxCell id="nRqpd17qnW-h2laGjD92-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#EFEFEF;strokeColor=#222222;strokeWidth=1.8;fontFamily=Segoe UI;fontSize=13;fontColor=#111111;spacing=6;" value="&lt;b&gt;University Leadership &amp;amp; Authorised Officials&lt;/b&gt;&lt;br&gt;Rector / PPK — Institutional mandate, budget &amp;amp; payment approval" vertex="1">
           <mxGeometry height="92" width="510" x="1144" y="240" as="geometry" />
         </mxCell>
         <mxCell id="nRqpd17qnW-h2laGjD92-3" edge="1" parent="1" source="nRqpd17qnW-h2laGjD92-1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;dashPattern=5 4;" target="nRqpd17qnW-h2laGjD92-2" value="">
