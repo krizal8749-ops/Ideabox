@@ -1,9 +1,120 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="OV2M8uQKwk-EdIFTUqQ1">
-    <mxGraphModel>
+  <diagram name="Gambar 1" id="OV2M8uQKwk-EdIFTUqQ1">
+    <mxGraphModel dx="1408" dy="741" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontStyle=1;fontColor=#111111;" value="PETA JALAN PENELITIAN (2023–2030): PENGUATAN KAPABILITAS MANAJEMEN RISET PERGURUAN TINGGI" vertex="1">
+          <mxGeometry height="26" width="1200" x="33" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-3" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#999999;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="132" as="sourcePoint" />
+            <mxPoint x="1236" y="132" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-4" parent="1" style="rounded=1;arcSize=45;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fillColor=#FFFFFF;strokeColor=#777777;fontColor=#333333;strokeWidth=1;" value="2023–2025" vertex="1">
+          <mxGeometry height="22" width="96" x="93" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#333333;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="136" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="248" width="222" x="30" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-7" parent="5HzsxHu8YjJZCfFKDf-v-6" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontStyle=1;fillColor=#595959;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Fondasi &amp; Prapenelitian" vertex="1">
+          <mxGeometry height="38" width="222" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-8" parent="5HzsxHu8YjJZCfFKDf-v-6" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=8.5;fontStyle=1;fillColor=#EAEAEA;strokeColor=none;fontColor=#444444;align=center;verticalAlign=middle;" value="FONDASI &amp; BERJALAN" vertex="1">
+          <mxGeometry height="20" width="152" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-9" parent="5HzsxHu8YjJZCfFKDf-v-6" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=10;fontColor=#222222;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=6;overflow=hidden;" value="• Teknometrik &amp; MCDM STP (terbit) + naskah model STP (&lt;i&gt;under review&lt;/i&gt;)&lt;br&gt;• &lt;i&gt;Lexicometric analysis&lt;/i&gt; RMA &amp; P1-ECA (sedang berjalan)" vertex="1">
+          <mxGeometry height="160" width="214" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-10" parent="1" style="rounded=1;arcSize=45;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fillColor=#111111;strokeColor=#111111;fontColor=#FFFFFF;strokeWidth=1.2;" value="2026 (USULAN PF)" vertex="1">
+          <mxGeometry height="22" width="130" x="322" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#111111;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="379" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#111111;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="248" width="222" x="276" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-13" parent="5HzsxHu8YjJZCfFKDf-v-12" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontStyle=1;fillColor=#111111;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Pemetaan Preferensi (TKT 1–3)" vertex="1">
+          <mxGeometry height="38" width="222" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-14" parent="5HzsxHu8YjJZCfFKDf-v-12" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=8.5;fontStyle=1;fillColor=#111111;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;" value="USULAN SAAT INI" vertex="1">
+          <mxGeometry height="20" width="152" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-15" parent="5HzsxHu8YjJZCfFKDf-v-12" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=10;fontColor=#222222;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=6;overflow=hidden;" value="• Literatur RMA–RBV &amp; survei nasional (Scopus 4 rumpun ASJC)&lt;br&gt;• Klaster profil peneliti (kinerja publikasi &amp; bidang ilmu)&lt;br&gt;• &lt;i&gt;Two-Level OPA&lt;/i&gt;, CLR-HAC &amp; Uji Nilai Morineau&lt;br&gt;• Peta prioritas 3 tingkat fasilitas penunjang riset" vertex="1">
+          <mxGeometry height="160" width="214" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-16" parent="1" style="rounded=1;arcSize=45;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fillColor=#FFFFFF;strokeColor=#777777;fontColor=#333333;strokeWidth=1;" value="2027" vertex="1">
+          <mxGeometry height="22" width="56" x="605" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#333333;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="628" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="248" width="222" x="522" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-19" parent="5HzsxHu8YjJZCfFKDf-v-18" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontStyle=1;fillColor=#595959;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Audit &amp; Mekanisme Kerja" vertex="1">
+          <mxGeometry height="38" width="222" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-20" parent="5HzsxHu8YjJZCfFKDf-v-18" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=8.5;fontStyle=1;fillColor=#EAEAEA;strokeColor=none;fontColor=#444444;align=center;verticalAlign=middle;" value="TAHAP LANJUT 1" vertex="1">
+          <mxGeometry height="20" width="152" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-21" parent="5HzsxHu8YjJZCfFKDf-v-18" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=10;fontColor=#222222;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=6;overflow=hidden;" value="• Audit kapabilitas eksisting PT &amp; validasi konstruk IRMC&lt;br&gt;• Analisis proses 4 tingkat, DSM/MDM, &lt;i&gt;Pipeline Index&lt;/i&gt; &amp; &lt;i&gt;bottleneck&lt;/i&gt; (TOC)" vertex="1">
+          <mxGeometry height="160" width="214" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-22" parent="1" style="rounded=1;arcSize=45;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fillColor=#FFFFFF;strokeColor=#777777;fontColor=#333333;strokeWidth=1;" value="2028–2029" vertex="1">
+          <mxGeometry height="22" width="96" x="831" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#333333;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="874" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="248" width="222" x="768" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-25" parent="5HzsxHu8YjJZCfFKDf-v-24" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontStyle=1;fillColor=#595959;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Efektivitas Investasi Riset" vertex="1">
+          <mxGeometry height="38" width="222" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-26" parent="5HzsxHu8YjJZCfFKDf-v-24" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=8.5;fontStyle=1;fillColor=#EAEAEA;strokeColor=none;fontColor=#444444;align=center;verticalAlign=middle;" value="TAHAP LANJUT 2" vertex="1">
+          <mxGeometry height="20" width="152" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-27" parent="5HzsxHu8YjJZCfFKDf-v-24" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=10;fontColor=#222222;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=6;overflow=hidden;" value="• Konfigurasi &lt;i&gt;Ordinary&lt;/i&gt; &amp; &lt;i&gt;Dynamic Capabilities&lt;/i&gt; (fsQCA)&lt;br&gt;• Panel multilevel / DiD (jeda kausal 3–5 tahun)&lt;br&gt;• Evaluasi multi-objektif" vertex="1">
+          <mxGeometry height="160" width="214" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-28" parent="1" style="rounded=1;arcSize=45;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontStyle=1;fillColor=#FFFFFF;strokeColor=#777777;fontColor=#333333;strokeWidth=1;" value="2029–2030" vertex="1">
+          <mxGeometry height="22" width="96" x="1077" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#333333;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1120" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
+          <mxGeometry height="248" width="222" x="1014" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-31" parent="5HzsxHu8YjJZCfFKDf-v-30" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fontStyle=1;fillColor=#595959;strokeColor=none;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Keberlanjutan Kapabilitas" vertex="1">
+          <mxGeometry height="38" width="222" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-32" parent="5HzsxHu8YjJZCfFKDf-v-30" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=8.5;fontStyle=1;fillColor=#EAEAEA;strokeColor=none;fontColor=#444444;align=center;verticalAlign=middle;" value="TAHAP LANJUT 3" vertex="1">
+          <mxGeometry height="20" width="152" x="35" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-33" parent="5HzsxHu8YjJZCfFKDf-v-30" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=10;fontColor=#222222;spacingLeft=10;spacingRight=8;spacingTop=4;spacingBottom=6;overflow=hidden;" value="• Studi longitudinal kuasi-eksperimental pascahibah eksternal &amp; nasional&lt;br&gt;• Siklus hidup kapabilitas&lt;br&gt;• Model institusionalisasi" vertex="1">
+          <mxGeometry height="160" width="214" x="4" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-34" edge="1" parent="1" source="5HzsxHu8YjJZCfFKDf-v-6" style="endArrow=classic;html=1;strokeColor=#111111;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5HzsxHu8YjJZCfFKDf-v-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-35" edge="1" parent="1" source="5HzsxHu8YjJZCfFKDf-v-12" style="endArrow=classic;html=1;strokeColor=#111111;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5HzsxHu8YjJZCfFKDf-v-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-36" edge="1" parent="1" source="5HzsxHu8YjJZCfFKDf-v-18" style="endArrow=classic;html=1;strokeColor=#111111;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5HzsxHu8YjJZCfFKDf-v-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5HzsxHu8YjJZCfFKDf-v-37" edge="1" parent="1" source="5HzsxHu8YjJZCfFKDf-v-24" style="endArrow=classic;html=1;strokeColor=#111111;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5HzsxHu8YjJZCfFKDf-v-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
